@@ -302,11 +302,11 @@ footer .flogo{display:block;width:210px;height:auto;margin:0 auto 8px}
 
 <div class="stats">
   <div class="wrap grid">
-    <div><b>10M+</b><span>streams on Spotify</span></div>
-    <div><b>95K</b><span>monthly Spotify listeners</span></div>
-    <div><b>175</b><span>countries listening (Spotify Wrapped 2025)</span></div>
-    <div><b>200K</b><span>TikTok followers · 25K on Instagram</span></div>
-    <div><b>NBC</b><span>music featured on <i>Suits LA</i></span></div>
+    <div><b>10M+</b><span>streams on Spotify</span><em>Spotify streams</em></div>
+    <div><b>95K</b><span>monthly Spotify listeners</span><em>monthly listeners</em></div>
+    <div><b>175</b><span>countries listening (Spotify Wrapped 2025)</span><em>countries listening</em></div>
+    <div><b>200K</b><span>TikTok followers · 25K on Instagram</span><em>TikTok followers</em></div>
+    <div><b>NBC</b><span>music featured on <i>Suits LA</i></span><em>featured on <i>Suits LA</i></em></div>
   </div>
 </div>
 
@@ -415,7 +415,7 @@ footer .flogo{display:block;width:210px;height:auto;margin:0 auto 8px}
     <div>
       <span class="script" style="color:#F3DDB0">Let’s Connect</span>
       <h2>Bring Sophia to Your Stage</h2>
-      <p class="sub2">Send your dates, stage and format. Sophia replies personally.</p>
+      <p class="sub2">Send your dates, stage and format. <span class="nb">Sophia replies personally.</span></p>
       <div class="socials">
         <a href="https://open.spotify.com/artist/49jbdB53LJr05LjbBxknRl" target="_blank" rel="noopener">Spotify</a>
         <a href="https://youtube.com/@sophiarayne" target="_blank" rel="noopener">YouTube</a>
@@ -579,12 +579,41 @@ a.fmt-sj{display:flex!important;flex-direction:column;gap:10px}
 .fmt h3,.fmt p{margin:0}
 .recap figcaption{flex-direction:column;align-items:flex-start;gap:2px}
 .socials{gap:10px 20px}
+.hook{text-wrap:balance}
+.stats em{display:none;font-style:normal}
+@media (max-width:720px){
+  .stats .wrap{padding-block:18px!important;padding-inline:8px}
+  .stats .grid{grid-template-columns:repeat(5,minmax(0,1fr))!important;row-gap:0!important}
+  .stats .grid div{padding:2px 4px!important;gap:3px;border-left:0!important}
+  .stats .grid div+div{border-left:1px solid rgb(42 16 32 / .25)!important}
+  .stats .grid div:last-child{grid-column:auto!important}
+  .stats b{font-size:clamp(1.05rem,5.4vw,1.45rem)!important}
+  .stats span{display:none}
+  h2{font-size:min(calc((100vw - 32px) * .066),1.95rem)!important;line-height:1.15}
+  .sun{width:min(66vw,300px)}
+  .songs{grid-template-columns:1fr!important;gap:10px!important;margin-top:18px}
+  .song{display:grid!important;grid-template-columns:64px minmax(0,1fr);column-gap:14px;row-gap:0;align-items:center}
+  .song .cov{grid-row:1 / span 3;width:64px}
+  .song .cov .sp-play{padding:4px!important}.song .cov .sp-play i{width:24px!important;height:24px!important}.song .cov .sp-play i svg{width:9px!important;height:9px!important}
+  .song b{font-size:1.1rem}
+  .gimgs,.gimgs.n3{grid-template-columns:repeat(3,minmax(0,1fr))!important;gap:6px!important}
+  .gimgs .gw,.gimgs.n3 .gw,.gimgs.n3 .gw:last-child{aspect-ratio:3/4!important;grid-column:auto!important}
+  .gimgs.n2{grid-template-columns:repeat(2,minmax(0,1fr))!important;max-width:240px}
+  .gimgs.n4{grid-template-columns:repeat(4,minmax(0,1fr))!important}
+  .hires{display:none!important}
+  .sjvid{max-width:220px!important}
+  .gallery{gap:20px}
+  .contact p.sub2 .nb{display:block}
+  .socials{flex-wrap:nowrap;justify-content:space-between;gap:8px;font-size:clamp(.72rem,3.4vw,.82rem);letter-spacing:.03em;margin-top:16px}
+  .socials a{white-space:nowrap}
+  .stats em{display:block;font-size:clamp(.56rem,2.6vw,.68rem);line-height:1.2;font-weight:400}
+}
 @media (max-width:720px){
   section{padding-block:56px}
   .sechead{margin-bottom:28px;gap:12px}
   .sechead p{max-width:none}
   .tagline{margin-top:26px;font-size:1.55rem}
-  .hook{font-size:1rem;padding-inline:4px}
+  .hook{font-size:1.06rem;line-height:1.6;padding-inline:2px}
   .next{flex-direction:column;row-gap:2px;border-radius:18px;padding:10px 18px;max-width:100%}
   .next .nx-ev::after{content:none}
   .stats .wrap{padding-block:24px}
